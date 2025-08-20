@@ -1,7 +1,8 @@
-Welcome to the Proyecto-ARQ-SISTEMAS-II wiki!
+### Información colaboradores
+***
 
-|Integrantes|Rol|
-|-|-|
-|Deisy Lorena Jimenez Martinez|Desarrollador|
-|Jennifer López Vanegas|Desarrollador|
-|Giovanny Briceño|Supervisor|
+|Integrantes                     |Rol          |
+|--------------------------------|-------------|
+|Deisy Lorena Jiménez Martínez   |Desarrollador|
+|Jennifer López Vanegas          |Desarrollador|
+|Giovanny Briceño                |Supervisor   |
