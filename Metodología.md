@@ -6,7 +6,7 @@ Para este proyecto se adoptará la metodología ágil SCRUM, ya que permite gest
 * Se trabajará en 5 Sprints de máximo 10 días cada uno.
 * Cada Sprint deberá producir un incremento funcional de la aplicación.
 
-### 2.Daily Scrum
+### 2. Daily Scrum
 En lugar de ser diario, se hará cada tercer día, con duración menor a 15 minutos.
 
 Se socializa:
