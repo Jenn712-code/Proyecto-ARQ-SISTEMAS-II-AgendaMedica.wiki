@@ -1,4 +1,4 @@
-Para este proyecto se adoptará la metodología ágil SCRUM, ya que permite gestionar de forma flexible, iterativa e incremental los avances en el desarrollo de la aplicación de agenda médica. El objetivo es garantizar entregas frecuentes de valor, mantener una comunicación constante y adaptarse a cambios en los requerimientos de manera eficiente.
+Para este proyecto se adoptará la metodología ágil SCRUM, ya que permite gestionar de forma flexible, iterativa e incremental los avances en el desarrollo de la aplicación de agenda médica. El objetivo es garantizar entregas frecuentes, mantener una comunicación constante y adaptarse a cambios en los requerimientos de manera eficiente.
 
 
 ## Eventos
