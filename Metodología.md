@@ -1,4 +1,16 @@
-Para este proyecto en cuestión, se utilizará la metodología SCRUM, con la respectiva asignación de roles y tareas 
-Manejando los eventos mediante 5 Sprint de máximo 10 días que definirá el tiempo de trabajo para cumplir con las funcionalidad y/o requerimientos establecidos
+Para este proyecto se adoptará la metodología ágil SCRUM, ya que permite gestionar de forma flexible, iterativa e incremental los avances en el desarrollo de la aplicación de agenda médica. El objetivo es garantizar entregas frecuentes de valor, mantener una comunicación constante y adaptarse a cambios en los requerimientos de manera eficiente.
 
-Con daily scrum cada tercer día en un tiempo determina menor a 15 min para socializar ¿Qué se hizo?, ¿Hubo algún bloqueo?¿Que se hará?
+
+## Eventos
+### 1. Sprint
+* Se trabajará en 5 Sprints de máximo 10 días cada uno.
+* Cada Sprint deberá producir un incremento funcional de la aplicación.
+
+### 2.Daily Scrum
+En lugar de ser diario, se hará cada tercer día, con duración menor a 15 minutos.
+
+Se socializa:
+
+* ¿Qué se hizo desde la última reunión?
+* ¿Qué se hará hasta la próxima?
+* ¿Existen bloqueos o impedimentos?
