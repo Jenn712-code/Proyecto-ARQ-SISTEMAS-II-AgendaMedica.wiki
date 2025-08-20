@@ -1,0 +1,1 @@
+La falta de organización en citas medicas y el olvido de toma de medicamentos afectan el seguimiento del tratamiento en los pacientes. Es por ello que la implementación de una app móvil de agenda medica
