@@ -1,7 +1,6 @@
 |Código|Descripción|Rol|Usuario funcional|
 |-|-|-|-|
 |RQ-01||||
-|-|-|-|-|
 |RQ-02||||
 |-|-|-|-|
 |RQ-03||||
