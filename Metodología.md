@@ -1,5 +1,13 @@
 Para este proyecto se adoptará la metodología ágil SCRUM, ya que permite gestionar de forma flexible, iterativa e incremental los avances en el desarrollo de la aplicación de agenda médica. El objetivo es garantizar entregas frecuentes, mantener una comunicación constante y adaptarse a cambios en los requerimientos de manera eficiente.
 
+## Roles
+Los roles asignados son los siguientes:
+
+|Rol             |Encargado                     |
+|----------------|------------------------------|
+|Product Owner   |Deisy Jiménez                 |
+|Scrum Master    |Jennifer López                |
+|Development Team|Deisy Jiménez & Jennifer López|
 
 ## Eventos
 ### 1. Sprint
