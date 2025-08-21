@@ -1,8 +1,8 @@
 ### Información colaboradores
 ***
 
-|Integrantes                     |Rol          |
-|--------------------------------|-------------|
-|Deisy Lorena Jiménez Martínez   |Desarrollador|
-|Jennifer López Vanegas          |Desarrollador|
-|Giovanny Briceño                |Supervisor   |
+|Integrantes                     |Correo                   |Rol          |
+|--------------------------------|-------------------------|-------------|
+|Deisy Lorena Jiménez Martínez   |djumenezm@ucentral.edu.co|Desarrollador|
+|Jennifer López Vanegas          |jlopezv6@ucentral.edu.co |Desarrollador|
+|Giovanny Briceño                |gbricenor@ucentral.edu.co|Supervisor   |
