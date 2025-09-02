@@ -7,3 +7,6 @@
 | [HU003](HU003) | Eliminar álbum          | Como coleccionista de música quiero eliminar un álbum para mantener mi colección limpia y organizada.                                  |       |
 | [HU004](HU004) | Listar álbumes          | Como coleccionista de música quiero ver todos mis álbumes en una lista para poder navegar fácilmente entre ellos.                      |      |
 | [HU005](HU005) | Ver información álbum   | Como coleccionista de música quiero ver la información detallada de un álbum para conocer sus canciones y demás detalles relevantes.   |       |
+| [HU005](HU006) | Ver información álbum   | Como coleccionista de música quiero ver la información detallada de un álbum para conocer sus canciones y demás detalles relevantes.   |       |
+| [HU005](HU007) | Ver información álbum   | Como coleccionista de música quiero ver la información detallada de un álbum para conocer sus canciones y demás detalles relevantes.   |       |
+| [HU005](HU008) | Ver información álbum   | Como coleccionista de música quiero ver la información detallada de un álbum para conocer sus canciones y demás detalles relevantes.   |       |
