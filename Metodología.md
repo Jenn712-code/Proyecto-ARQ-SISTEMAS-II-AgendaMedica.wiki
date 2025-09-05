@@ -11,11 +11,11 @@ Los roles asignados son los siguientes:
 
 ## Eventos
 ### 1. Sprint
-* Se trabajará en 5 Sprints de máximo 10 días cada uno.
+* Se trabajará con 4 Sprints de máximo 2 semanas (14 días) cada uno.
 * Cada Sprint deberá producir un incremento funcional de la aplicación.
 
 ### 2. Daily Scrum
-En lugar de ser diario, se hará cada tercer día, con duración menor a 15 minutos.
+En lugar de ser diario, se hará cada dos días, con una duración menor a 15 minutos.
 
 Se socializa:
 
