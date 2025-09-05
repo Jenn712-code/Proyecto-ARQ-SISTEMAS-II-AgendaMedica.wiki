@@ -1,7 +1,8 @@
 Aquí encontrarás el proyecto Agenda Médica, una aplicación móvil pensada para ayudar a los pacientes a organizar sus citas médicas y llevar un control para la toma de sus medicamentos. El propósito es brindar una herramienta confiable y fácil de usar que facilite el cuidado de la salud, permitiendo a los usuarios gestionar su tiempo y mejorar la adherencia a los tratamientos médicos.
 
-### Información colaboradores
 ***
+
+### Información colaboradores
 
 |Integrantes                     |Correo                   |Rol          |
 |--------------------------------|-------------------------|-------------|
