@@ -1,5 +1,3 @@
-# Historias de Usuario
-
 | Código   | Nombre                  | Descripción                                                                                                                             | Responsable |
 |----------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|-------------|
 | [HU001](HU001) | Iniciar sesión         | Como usuario registrado quiero iniciar sesión con mi correo y contraseña para acceder de forma segura a mis datos médicos.                       |  Jennifer     |
