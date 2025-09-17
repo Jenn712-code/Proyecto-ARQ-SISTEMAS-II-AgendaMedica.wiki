@@ -1,3 +1,5 @@
+## Product Backlog
+
 | Código         | HU                                       | PHU    | Sprint 1| Sprint 2|Sprint 3|Sprint 4| Responsable |                                                                                                                  
 |----------------|------------------------------------------|--------|---------|---------|--------|--------|-------------|
 | [HU001](HU001) | Iniciar sesión                           | 3      | x       |         |        |        | Jennifer    |
@@ -21,3 +23,11 @@
 | [HU019](HU019) | Visualizar medicamentos programados      | 3      |         |         | x      |        | Jennifer    |
 | [HU020](HU020) | Visualizar medicamentos consumidos       | 3      |         |         | x      |        | Jennifer    |
 | [HU021](HU021) | Visualizar medicamentos omitidos         | 3      |         |         | x      |        | Jennifer    |
+
+## Sprint Backlog 1
+| Código         | HU                                       | PHU    | Responsable |                                                                                                                  
+|----------------|------------------------------------------|--------|-------------|
+| [HU001](HU001) | Iniciar sesión                           | 3      | Jennifer    |
+| [HU002](HU002) | Crear cita médica                        | 5      | Deisy       |
+| [HU009](HU009) | Registrar medicamento                    | 5      | Jennifer    |
+| [HU015](HU015) | Cerrar sesión                            | 1      | Jennifer    |
