@@ -6,7 +6,7 @@
 * Invitados - Product Owner / Desarrollador: Deisy Jiménez
 * Asistentes - Scrum Master/ Desarrollador: Jennifer López
 
-| HU Asignadas               | Desarrollador    | ¿Qué ha hecho?    | ¿Hay bloqueantes?       | ¿Qué voy a hacer?  |
-|----------------------------|------------------|-------------------|-------------------------|--------------------|
-| HU001 - Iniciar sesión     |  Jennifer López  |                   |                         |                    |
-| HU002 - Crear cita médica  |  Deisy Jiménez   |                   |                         |                    |
+| HU Asignadas               | Desarrollador    | ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|----------------------------|------------------|-----------------|-------------------|------------------------------|
+| HU001 - Iniciar sesión     |  Jennifer López  |                 |                   | Creación de la entidad usuario , repositorio, servicio, controlador|
+| HU002 - Crear cita médica  |  Deisy Jiménez   |                 |                   |                    |
