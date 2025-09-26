@@ -15,4 +15,4 @@
 * [Sprint Backlog 1](Sprint-backlog-1)
 
 #### Desarrollo
-* [Seguimiento](seguimiento)
+* [Seguimiento Daily's](seguimiento)
