@@ -1,3 +1,70 @@
+##  Daily N°7  - Sprint 2
+
+###  Fecha: 01 / Octubre / 2025 - Hora: 08:00pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | | No | |
+| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | | No | |
+| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| | No | |
+| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| | No | |
+
+###  Deuda Técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Continuar implementación del frontend con Flutter | No | Continuar implementación del frontend|
+| [HU003](HU003) - Registrar medicamento                    |Jennifer López| Continuar implementación del frontend con Flutter | No | Continuar implementación del frontend|
+
+##  Daily N°6  - Sprint 2
+
+###  Fecha: 29 / Sept / 2025 - Hora: 08:00pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU005|
+| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU006|
+| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU007|
+| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU008|
+
+###  Deuda Técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU001](HU001) - Iniciar sesión                           |Jennifer López| Desarrollo frontend: Homepage completado en Flutter, validaciones de campos (correo y contraseña con AlertDialog), prueba de conectividad con backend Quarkus satisfactoria. Funcionalidad básica: ingreso si el usuario está registrado, mensaje para registrarse si no lo está. No incluye registro, olvido de contraseña o token JWT | No | Continuar con implementación del Sprint 2|
+| [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | No se ha continuado con la implementación del frontend con Flutter | No | Continuar implementación del frontend|
+| [HU003](HU003) - Registrar medicamento                    |Jennifer López| No se ha continuado con la implementación del frontend con Flutter | No | Continuar implementación del frontend|
+| [HU004](HU004) - Cerrar sesión                            |Jennifer López| Desarrollo frontend: adición de botón “Cerrar sesión” en Dashboardpage, validación con AlertDialog para confirmar salida, redirección a Homepage | No  | Continuar con implementación del Sprint 2|
+
+##  Daily N°5  - Sprint 2
+
+###  Fecha: 27 / Sept / 2025 - Hora: 05:30pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU005|
+| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU006|
+| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU007|
+| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU008|
+
+###  Deuda Técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU001](HU001) - Iniciar sesión                           |Jennifer López| Creación de base técnica para frontend en Intellij: creación de proyecto Flutter, configuración SDK Android, instalación emulador y dependencias | No | Continuar implementación con Flutter|
+| [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Revisión técnica previa: preparación del entorno Flutter necesaria para implementación de HU002 | No | Continuar implementación con Flutter|
+| [HU003](HU003) - Registrar medicamento                    |Jennifer López| Revisión técnica previa: configuración entorno y pruebas iniciales para soporte de HU003 | No | Continuar implementación con Flutter|
+| [HU004](HU004) - Cerrar sesión                            |Jennifer López| Revisión técnica previa: configuración entorno y pruebas iniciales para soporte de HU004 | No  | Continuar implementación con Flutter|
+
 ##  Daily N°4  - Sprint 1
 
 ###  Fecha: 25 / Sept / 2025 - Hora: 11:00am
