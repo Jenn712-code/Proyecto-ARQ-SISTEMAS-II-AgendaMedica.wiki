@@ -8,10 +8,10 @@
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | | No | |
-| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | | No | |
-| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| | No | |
-| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| | No | |
+| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | Mockups| No | |
+| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | Mockups| No | |
+| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| Mockups| No | |
+| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| Mockups| No | |
 
 ###  Deuda Técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
@@ -37,7 +37,7 @@
 ###  Deuda Técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU001](HU001) - Iniciar sesión                           |Jennifer López| Desarrollo frontend: Homepage completado en Flutter, validaciones de campos (correo y contraseña con AlertDialog), prueba de conectividad con backend Quarkus satisfactoria. Funcionalidad básica: ingreso si el usuario está registrado, mensaje para registrarse si no lo está. No incluye registro, olvido de contraseña o token JWT | No | Continuar con implementación del Sprint 2|
+| [HU001](HU001) - Iniciar sesión                           |Jennifer López| Desarrollo frontend: Homepage completado en Flutter, validaciones de campos (correo y contraseña con AlertDialog), prueba de conectividad con backend Quarkus satisfactoria. Completada funcionalidad básica: redirección a "Dashboardpage" si el usuario está registrado, mensaje para registrarse si no lo está. (No incluye registro, olvido de contraseña o token JWT) | No | Continuar con implementación del Sprint 2|
 | [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | No se ha continuado con la implementación del frontend con Flutter | No | Continuar implementación del frontend|
 | [HU009](HU009) - Registrar medicamento                    |Jennifer López| No se ha continuado con la implementación del frontend con Flutter | No | Continuar implementación del frontend|
 | [HU015](HU015) - Cerrar sesión                            |Jennifer López| Desarrollo frontend: adición de botón “Cerrar sesión” en Dashboardpage, validación con AlertDialog para confirmar salida, redirección a Homepage | No  | Continuar con implementación del Sprint 2|
