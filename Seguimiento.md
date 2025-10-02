@@ -8,10 +8,10 @@
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | Mockups| No | |
-| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | Mockups| No | |
-| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| Mockups| No | |
-| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| Mockups| No | |
+| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | | No | |
+| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | | No | |
+| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| | No | |
+| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| | No | |
 
 ###  Deuda Técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
@@ -29,10 +29,10 @@
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU005|
-| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU006|
-| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU007|
-| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| No iniciado (prioridad deuda técnica)| No |Continuar con deuda técnica, luego iniciar HU008|
+| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | Se diseño el mockup de la pantalla de recordatorio de citas médicas| No | Continuar con el desarrollo en el Backend|
+| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | Se diseño el mockup de la pantalla de notificación de citas médicas| No |Continuar con el desarrollo en el Backend|
+| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| Se diseño el mockup de la pantalla de recordatorio de medicamentos| No |Continuar con el desarrollo en el Backend|
+| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| Se diseño el mockup de la pantalla de notificación de medicamentos| No |Continuar con el desarrollo en el Backend|
 
 ###  Deuda Técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
