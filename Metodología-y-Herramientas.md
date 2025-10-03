@@ -18,6 +18,13 @@ Los roles asignados son los siguientes:
 ### 
 * En cada Sprint se implementarán como mínimo 2 historias de usuario (HU).
 
+## Fechas estimadas:
+
+* **Sprint 1:** Martes 16 Septiembre / 2025 - Martes 30 Septiembre / 2025
+* **Sprint 2:** Martes 30 Septiembre / 2025 - Martes 14 Octubre / 2025
+* **Sprint 3:** Martes 14 Octubre / 2025 - Martes 28 Octubre / 2025
+* **Sprint 4:** Martes 28 Octubre / 2025 - Martes 11 Noviembre / 2025
+
 ### 2. Daily Scrum
 En lugar de ser diario, se hará cada dos días, con una duración menor a 15 minutos.
 
