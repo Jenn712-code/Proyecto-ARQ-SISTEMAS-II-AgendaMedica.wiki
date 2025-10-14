@@ -13,7 +13,7 @@
 | [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| Se diseño el mockup de la pantalla de recordatorio de medicamentos| No |Continuar con el desarrollo en el Backend|
 | [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| Se diseño el mockup de la pantalla de notificación de medicamentos| No |Continuar con el desarrollo en el Backend|
 
-###  Deuda técnica
+### Deuda técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
 | [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Diseño del formulario de creación de cita médica con Flutter | No | Continuar implementación del frontend|
