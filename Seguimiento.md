@@ -1,6 +1,6 @@
 ##  Daily N°8  - Sprint 2
 
-###  Fecha:  / Octubre / 2025 - Hora: 
+###  Fecha: 14 / Octubre / 2025 - Hora: 
 ***
 
 * Asistente: Product Owner / Desarrollador: Deisy Jiménez 
@@ -8,19 +8,24 @@
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | Se diseño el mockup de la pantalla de recordatorio de citas médicas| No | Continuar con el desarrollo en el Backend|
+| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | Se diseño el mockup de la pantalla de recordatorio de citas médicas, se agregaron las entidades Recordatorio y tipoServicio, y en datos prueba se agrego el tipoServicio| No | Continuar con el desarrollo en el Backend|
 | [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | Se diseño el mockup de la pantalla de notificación de citas médicas| No |Continuar con el desarrollo en el Backend|
 | [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| Se diseño el mockup de la pantalla de recordatorio de medicamentos| No |Continuar con el desarrollo en el Backend|
 | [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| Se diseño el mockup de la pantalla de notificación de medicamentos| No |Continuar con el desarrollo en el Backend|
 
+Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Diseño del formulario de creación de cita médica con Flutter | No | Continuar implementación del frontend|
+| [HU009](HU009) - Registrar medicamento                    |Jennifer López| Continuar implementación del frontend con Flutter | No | Continuar implementación del frontend|
 
 ***
-### Semana de Receso: Lunes 06 de Octubre 2025 - Sabado 11 de Octubre 2025
+### Semana de Receso: Lunes 06 de Octubre 2025 - Sábado 11 de Octubre 2025
 ***
 
 ##  Daily N°7  - Sprint 1
 
-###  Fecha: 01 / Octubre / 2025 - Hora: 08:00pm
+###  Fecha: 01 / Octubre / 2025 - Hora: 10:00pm
 ***
 
 * Asistente: Product Owner / Desarrollador: Deisy Jiménez 
@@ -28,7 +33,7 @@
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU001](HU001) - Iniciar sesión                           |Jennifer López| Desarrollo frontend: Homepage completado en Flutter, validaciones de campos (correo y contraseña), prueba de conectividad con backend Quarkus satisfactoria. Completada funcionalidad básica: redirección a "Dashboardpage" si el usuario está registrado, mensaje para registrarse si no lo está. (No incluye registro, olvido de contraseña o token JWT) | No | Continuar con implementación del Sprint 2|
+| [HU001](HU001) - Iniciar sesión                           |Jennifer López| Adición de recursos relacionados a la función de recuperación de contraseña, con pruebas de envió a correo electrónico con uso de token JWT, respuesta satisfactoria en Api Tester) | No | Continuar con implementación del Sprint 2|
 | [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Diseño del formulario de creación de cita médica con Flutter | No | Continuar implementación del frontend|
 | [HU009](HU009) - Registrar medicamento                    |Jennifer López| Continuar implementación del frontend con Flutter | No | Continuar implementación del frontend|
 | [HU015](HU015) - Cerrar sesión                            |Jennifer López| HU Terminada | No  | HU Terminada|
