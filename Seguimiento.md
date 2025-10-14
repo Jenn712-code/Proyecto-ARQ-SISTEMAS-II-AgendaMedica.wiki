@@ -1,4 +1,4 @@
-##  Daily N°9  - Sprint 2
+##  Daily N°2 - Sprint 2
 
 ###  Fecha: 14 / Octubre / 2025 - Hora: 9:20am
 ***
@@ -19,7 +19,7 @@
 | [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Diseño del formulario de creación de cita médica con Flutter | No | Continuar implementación del frontend|
 | [HU009](HU009) - Registrar medicamento                    |Jennifer López| Continuar implementación del frontend con Flutter | No | Continuar implementación del frontend|
 
-##  Daily N°8  - Sprint 2
+##  Daily N°1  - Sprint 2
 
 ###  Fecha: 12 / Octubre / 2025 - Hora: 8:00am
 ***
