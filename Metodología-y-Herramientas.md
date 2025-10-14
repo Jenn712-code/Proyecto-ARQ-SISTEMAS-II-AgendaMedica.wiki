@@ -20,10 +20,10 @@ Los roles asignados son los siguientes:
 
 ### Fechas estimadas:
 
-* **Sprint 1:** Martes 16 Septiembre / 2025 - Martes 30 Septiembre / 2025
-* **Sprint 2:** Martes 30 Septiembre / 2025 - Martes 14 Octubre / 2025
-* **Sprint 3:** Martes 14 Octubre / 2025 - Martes 28 Octubre / 2025
-* **Sprint 4:** Martes 28 Octubre / 2025 - Martes 11 Noviembre / 2025
+* **Sprint 1:** Jueves 18 Septiembre / 2025 - Jueves 02 Octubre / 2025
+* **Sprint 2:** Lunes 13 Octubre / 2025 - Lunes 27 Octubre / 2025
+* **Sprint 3:** Lunes 27 Octubre / 2025 - Lunes 10 Noviembre / 2025
+* **Sprint 4:** Lunes 10 Noviembre / 2025 - Lunes 24 Noviembre / 2025
 
 ### 2. Daily Scrum
 En lugar de ser diario, se hará cada dos días, con una duración menor a 15 minutos.
