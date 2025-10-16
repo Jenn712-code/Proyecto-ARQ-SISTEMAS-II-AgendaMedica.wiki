@@ -1,3 +1,19 @@
+##  Daily N°3 - Sprint 2
+
+###  Fecha: 16 / Octubre / 2025 - Hora: 9:36am
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+### Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Diseño del formulario de creación de cita médica con Flutter con validaciones | El frontend no reconoce el id de especialidad por lo tanto, no se esta guardando la cita creada | Solucionar bloqueante y continuar implementación del frontend|
+| [HU009](HU009) - Registrar medicamento                    |Jennifer López| Diseño del formulario de registro de medicamento con validaciones | No | Conectar el frontend con el backend para guardarla en BD|
+
+
+
 ##  Daily N°2 - Sprint 2
 
 ###  Fecha: 14 / Octubre / 2025 - Hora: 9:20am
@@ -8,10 +24,10 @@
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | Se diseño el mockup de la pantalla de recordatorio de citas médicas, se agregaron las entidades Recordatorio y tipoServicio, y en datos prueba se agrego el tipoServicio| No | Continuar con el desarrollo en el Backend|
-| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | Se diseño el mockup de la pantalla de notificación de citas médicas| No |Continuar con el desarrollo en el Backend|
-| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| Se diseño el mockup de la pantalla de recordatorio de medicamentos| No |Continuar con el desarrollo en el Backend|
-| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| Se diseño el mockup de la pantalla de notificación de medicamentos| No |Continuar con el desarrollo en el Backend|
+| [HU005](HU005) - Configurar recordatorio de citas médicas |Deisy Jiménez | Se diseño el mockup de la pantalla de recordatorio de citas médicas, se agregaron las entidades Recordatorio y tipoServicio, y en datos prueba se agrego el tipoServicio| No | Continuar con deuda técnica|
+| [HU006](HU006) - Recibir notificación de citas médicas    |Deisy Jiménez | Se diseño el mockup de la pantalla de notificación de citas médicas| No |Continuar con deuda técnica|
+| [HU007](HU007) - Configurar recordatorio de medicamentos  |Jennifer López| Se diseño el mockup de la pantalla de recordatorio de medicamentos| No |Continuar con deuda técnica|
+| [HU008](HU008) - Recibir notificación de medicamentos     |Jennifer López| Se diseño el mockup de la pantalla de notificación de medicamentos| No |Continuar con deuda técnica|
 
 ### Deuda técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
