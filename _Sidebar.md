@@ -12,7 +12,7 @@
 * [Requerimientos](requerimientos)
 * [Historias de usuario](Historias-de-Usuario)
 * [Backlog](backlog)
-* [Sprint Backlog 1](Sprint-backlog-1)
+* [Sprint Backlog 1](seguimiento)
 * [Sprint Backlog 2](Sprint-backlog-2)
 
 #### Desarrollo
