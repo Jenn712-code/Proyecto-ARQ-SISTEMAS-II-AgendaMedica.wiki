@@ -1,3 +1,17 @@
+##  Daily N°4 - Sprint 2
+
+###  Fecha: 18 / Octubre / 2025 - Hora: 9:36am
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+### Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Solución del bloqueante que impedia el reconocimiento del id de la especialidad, por tanto se logra el guardado exitoso de la cita medica en BD  | No | HU TERMINADA |
+| [HU009](HU009) - Registrar medicamento                    |Jennifer López| Se logra conexión con backend, se solucionan errores presentados de formato y se logra correcto guardado en BD del mismo | No | HU TERMINADA |
+
 ##  Daily N°3 - Sprint 2
 
 ###  Fecha: 16 / Octubre / 2025 - Hora: 9:36am
@@ -59,10 +73,10 @@ Reunión general para socialización de cambios, solución de errores de ejecuci
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU001](HU001) - Iniciar sesión                           |Jennifer López| Adición de recursos relacionados a la función de recuperación de contraseña, con pruebas de envió a correo electrónico con uso de token JWT, respuesta satisfactoria en Api Tester) | No | Continuar con implementación del Sprint 2|
+| [HU001](HU001) - Iniciar sesión                           |Jennifer López| Adición de recursos relacionados a la función de recuperación de contraseña, con pruebas de envió a correo electrónico con uso de token JWT, respuesta satisfactoria en Api Tester) | No | HU TERMINADA |
 | [HU002](HU002) - Crear cita médica                        |Deisy Jiménez | Diseño del formulario de creación de cita médica con Flutter | No | Continuar implementación del frontend|
 | [HU009](HU009) - Registrar medicamento                    |Jennifer López| Continuar implementación del frontend con Flutter | No | Continuar implementación del frontend|
-| [HU015](HU015) - Cerrar sesión                            |Jennifer López| HU Terminada | No  | HU Terminada|
+| [HU015](HU015) - Cerrar sesión                            |Jennifer López| HU Terminada | No  | HU TERMINADA |
 
 ##  Daily N°6  - Sprint 1
 
