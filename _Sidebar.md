@@ -16,5 +16,5 @@
 * [Sprint Backlog 2](Sprint-backlog-2)
 
 #### Desarrollo
-* [Daily's Sprint 1](seguimiento)
-* [Daily's Sprint 2](Daily's Sprint 2)
+* [Daily's Sprint 1](Daily's-Sprint-1)
+* [Daily's Sprint 2](Daily's-Sprint-2)
