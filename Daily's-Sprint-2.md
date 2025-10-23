@@ -1,3 +1,34 @@
+##  Daily N°5 - Sprint 2
+
+###  Fecha: 23 / Octubre / 2025 - Hora: 4:00pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU005](HU005) - Configurar recordatorio de citas médicas | Deisy Jiménez   | Inicie la creación de las pantallas en Flutter para la configuración de recordatorios de citas médicas dentro del tapbar de perfil| No | Continuar con la interfaz de configuración y preparar la lógica de conexión con el backend|
+| [HU006](HU006) - Recibir notificación de citas médicas    | Jennifer López  | Empecé el desarrollo de la pantalla de notificaciones en el tapbar de perfil, estructurando los elementos visuales y la navegación básica| No| Implementar la lógica visual y estructural de las notificaciones, integrando sus componentes principales|
+| [HU007](HU007) - Configurar recordatorio de medicamentos  | Deisy Jiménez   | Desarrolló la interfaz correspondiente a la configuración de recordatorios de medicamentos, aplicando la nueva distribución de roles definida en el sprint| No | Ajustar la funcionalidad del diseño y avanzar en la definición de las acciones de guardado de recordatorios|
+| [HU008](HU008) - Recibir notificación de medicamentos| Jennifer López  | Cree la entidad "Notificación" en el backend con sus atributos, repositorio y servicio base, estableciendo la estructura inicial para las operaciones respectivas| No | Probar la entidad en el backend y continuar con el desarrollo de la pantalla de notificaciones|
+
+##  Daily N°5 - Sprint 2
+
+###  Fecha: 20 / Octubre / 2025 - Hora: 11:30pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU005](HU005) - Configurar recordatorio de citas médicas | Deisy Jiménez   | Finalice junto con mi compañera la corrección de errores pendientes del sprint anterior, resolviendo los bloqueantes relacionados con la base de datos y no reconocimiento de la entidad Especialidad| No | Iniciar el desarrollo del Sprint 2 con la configuración de los recordatorios en el frontend de Flutter|
+| [HU006](HU006) - Recibir notificación de citas médicas    | Deisy Jiménez   | Revisión de las entidades del backend y validación del funcionamiento correcto tras resolver la deuda técnica| No | Coordinar con el equipo el desarrollo de las pantallas de notificaciones|
+| [HU007](HU007) - Configurar recordatorio de medicamentos  | Jennifer López  | Apoyo en la corrección de la duplicidad de datos y configuraciones del SDK, para completar la deuda técnica del Sprint 1| No | Preparar los archivos base en Flutter para iniciar las interfaces de configuración de recordatorios|
+| [HU008](HU008) - Recibir notificación de medicamentos | Jennifer López  | Participación en la solución del error de actualización (pull) que impedía sincronizar las ramas, logrando con la compañera dejar el entorno Git totalmente funcional | No | Empezar a planificar la implementación de la entidad de notificación en el backend y el diseño en Flutter.|
+
+
 ##  Daily N°4 - Sprint 2
 
 ###  Fecha: 18 / Octubre / 2025 - Hora: 8:21am
