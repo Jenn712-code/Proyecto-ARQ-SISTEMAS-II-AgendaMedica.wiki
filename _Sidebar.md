@@ -27,4 +27,5 @@
 
 ***
 #### Sprint Review
-* [Sprint 2](https://github.com/user-attachments/files/23103613/Sprint.Review.-.Sprint.2.pdf)
+* [Sprint 2 - Review](https://github.com/user-attachments/files/23103613/Sprint.Review.-.Sprint.2.pdf)
+* [Sprint 2 - Video de Avances](https://drive.google.com/file/d/1P6ah5B3qeYiPieYX_yKebZl0cJMEcPKs/view?usp=drive_link)
