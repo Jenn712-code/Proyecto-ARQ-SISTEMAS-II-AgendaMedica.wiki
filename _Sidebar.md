@@ -21,8 +21,8 @@
 * [Daily's Sprint 2](Daily's-Sprint-2)
 
 #### Sprint Retrospective
-* [Sprint Retrospective 1]()
-* [Sprint Retrospective 2]()
+* [Sprint Retrospective 1](Sprint-Retrospective-1)
+* [Sprint Retrospective 2](Sprint-Retrospective-1)
 
 #### Sprint Review
-* [Sprint 2]()
+* [Sprint 2](Sprint-2)
