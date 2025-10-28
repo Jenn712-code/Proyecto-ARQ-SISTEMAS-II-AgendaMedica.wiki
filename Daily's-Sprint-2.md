@@ -1,6 +1,6 @@
 ##  Daily N°5 - Sprint 2
 
-###  Fecha: 23 / Octubre / 2025 - Hora: 4:00pm
+###  Fecha: 22 / Octubre / 2025 - Hora: 4:00pm
 ***
 
 * Asistente: Product Owner / Desarrollador: Deisy Jiménez 
