@@ -1,5 +1,22 @@
 ##  Daily N°1 - Sprint 3
 
+###  Fecha: 30 / Octubre / 2025 - Hora: 7:49am
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU016](HU016) Visualizar citas pendientes|  Deisy       |Se creó la pantalla de Visualizar citas pendientes utilizando un Tab Bar para la navegación entre secciones y widgets tipo card para mostrar los atributos de cada cita de manera visual y ordenada |No   | Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
+| [HU017](HU017) Visualizar citas asistidas|  Deisy       |Se desarrolló la pantalla de Visualizar citas asistidas aplicando un Tab Bar para la navegación y widgets tipo card para la presentación de los detalles de cada cita |No   | Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
+| [HU018](HU018) Visualizar citas canceladas|  Deisy       |Se implementó la pantalla de Visualizar citas canceladas usando un Tab Bar para organizar la navegación entre categorías y widgets tipo card para mostrar la información de cada cita de forma clara y accesible |No   | Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
+| [HU019](HU019) Visualizar medicamentos programados|  Jennifer    |Se creó la pantalla de Visualizar medicamentos programados utilizando un Tab Bar para navegar entre categorías de medicamentos y widgets tipo card para presentar los atributos de cada medicamento de manera organizada|No|Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
+| [HU020](HU020) Visualizar medicamentos consumidos|  Jennifer    |Se desarrolló la pantalla de Visualizar medicamentos consumidos aplicando un Tab Bar para la navegación y widgets tipo card para mostrar los detalles de cada medicamento consumido de manera clara|No|Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
+| [HU021](HU021) Visualizar medicamentos omitidos|  Jennifer    |Se implementó la pantalla de Visualizar medicamentos omitidos usando un Tab Bar para organizar la navegación entre secciones y widgets tipo card para mostrar la información de los medicamentos omitidos de forma estructurada|No|Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
+
+##  Daily N°1 - Sprint 3
+
 ###  Fecha: 28 / Octubre / 2025 - Hora: 7:00am
 ***
 
@@ -8,13 +25,13 @@
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU012](HU012) Registrar archivo en historial médico|  Jennifer    |Se diseño el mockup de la pantalla de Registrar archivo en historial médico |No   | Continuar con implementación del backend |
-| [HU016](HU016) Visualizar citas pendientes|  Deisy       |Se diseño el mockup de la pantalla de Visualizar citas pendientes |No   | Continuar con implementación del backend |
-| [HU017](HU017) Visualizar citas asistidas|  Deisy       |Se diseño el mockup de la pantalla de Visualizar citas asistidas |No   | Continuar con implementación del backend |
-| [HU018](HU018) Visualizar citas canceladas|  Deisy       |Se diseño el mockup de la pantalla de Visualizar citas canceladas |No   | Continuar con implementación del backend |
-| [HU019](HU019) Visualizar medicamentos programados|  Jennifer    |Se diseño el mockup de la pantalla de Visualizar medicamentos programados |No   | Continuar con implementación del backend |
-| [HU020](HU020) Visualizar medicamentos consumidos|  Jennifer    |Se diseño el mockup de la pantalla de Visualizar medicamentos consumidos |No   | Continuar con implementación del backend |
-| [HU021](HU021) Visualizar medicamentos omitidos|  Jennifer    |Se diseño el mockup de la pantalla de Visualizar medicamentos omitidos |No | Continuar con implementación del backend |
+| [HU012](HU012) Registrar archivo en historial médico|  Jennifer    |Se diseño el mockup de la pantalla de Registrar archivo en historial médico |No   | Continuar con la implementación de la idea de diseño de pantallas en el Frontend |
+| [HU016](HU016) Visualizar citas pendientes|  Deisy       |Se diseño el mockup de la pantalla de Visualizar citas pendientes |No   | Continuar con la implementación de la idea de diseño de pantallas en el Frontend|
+| [HU017](HU017) Visualizar citas asistidas|  Deisy       |Se diseño el mockup de la pantalla de Visualizar citas asistidas |No   | Continuar con la implementación de la idea de diseño de pantallas en el Frontend|
+| [HU018](HU018) Visualizar citas canceladas|  Deisy       |Se diseño el mockup de la pantalla de Visualizar citas canceladas |No   | Continuar con la implementación de la idea de diseño de pantallas en el Frontend|
+| [HU019](HU019) Visualizar medicamentos programados|  Jennifer    |Se diseño el mockup de la pantalla de Visualizar medicamentos programados |No   | Continuar con la implementación de la idea de diseño de pantallas en el Frontend|
+| [HU020](HU020) Visualizar medicamentos consumidos|  Jennifer    |Se diseño el mockup de la pantalla de Visualizar medicamentos consumidos |No   | Continuar con la implementación de la idea de diseño de pantallas en el Frontend|
+| [HU021](HU021) Visualizar medicamentos omitidos|  Jennifer    |Se diseño el mockup de la pantalla de Visualizar medicamentos omitidos |No | Continuar con la implementación de la idea de diseño de pantallas en el Frontend|
 
 
 
