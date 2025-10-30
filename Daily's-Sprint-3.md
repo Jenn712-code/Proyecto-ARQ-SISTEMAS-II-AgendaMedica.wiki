@@ -1,4 +1,4 @@
-##  Daily N°1 - Sprint 3
+##  Daily N°2 - Sprint 3
 
 ###  Fecha: 30 / Octubre / 2025 - Hora: 7:49am
 ***
