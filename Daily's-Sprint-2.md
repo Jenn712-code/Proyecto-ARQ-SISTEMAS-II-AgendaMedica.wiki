@@ -1,4 +1,4 @@
-##  Daily N°5 - Sprint 2
+##  Daily N°6 - Sprint 2
 
 ###  Fecha: 22 / Octubre / 2025 - Hora: 4:00pm
 ***
