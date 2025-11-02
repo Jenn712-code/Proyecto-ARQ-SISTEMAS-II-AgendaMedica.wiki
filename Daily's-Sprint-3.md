@@ -15,6 +15,12 @@
 | [HU020](HU020) Visualizar medicamentos consumidos|  Jennifer    |Se desarrolló la pantalla de Visualizar medicamentos consumidos aplicando un Tab Bar para la navegación y widgets tipo card para mostrar los detalles de cada medicamento consumido de manera clara|No|Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
 | [HU021](HU021) Visualizar medicamentos omitidos|  Jennifer    |Se implementó la pantalla de Visualizar medicamentos omitidos usando un Tab Bar para organizar la navegación entre secciones y widgets tipo card para mostrar la información de los medicamentos omitidos de forma estructurada|No|Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
 
+### Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU005](HU005) - Configurar recordatorio de citas médicas | Deisy Jiménez   | Se logró conectar correctamente el backend con el frontend, permitiendo guardar en la base de datos la configuración del tiempo de anticipación para el recordatorio de citas médicas. Además, se muestra en el desplegable un trailing text que indica el tiempo configurado  | No | HU TERMINADA |
+| [HU007](HU007) - Configurar recordatorio de medicamentos  | Jennifer López   | Se logró conectar correctamente el backend con el frontend, permitiendo guardar en la base de datos la configuración del tiempo de anticipación para el recordatorio de medicamentos. Además, se muestra en el desplegable un trailing text que indica el tiempo configurado | No | HU TERMINADA |
+
 ##  Daily N°1 - Sprint 3
 
 ###  Fecha: 28 / Octubre / 2025 - Hora: 7:00am
