@@ -1,6 +1,6 @@
 ##  Daily N°2 - Sprint 3
 
-###  Fecha: 30 / Octubre / 2025 - Hora: 7:49am
+###  Fecha: 30 / Octubre / 2025 - Hora: 8:24pm
 ***
 
 * Asistente: Product Owner / Desarrollador: Deisy Jiménez 
