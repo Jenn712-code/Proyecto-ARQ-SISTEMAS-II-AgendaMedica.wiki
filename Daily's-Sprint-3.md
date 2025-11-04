@@ -6,6 +6,7 @@
 * Asistente: Product Owner / Desarrollador: Deisy Jiménez 
 * Asistente: Scrum Master / Desarrollador: Jennifer López
 
+### Deuda técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
 | [HU006](HU006) Recibir notificación de citas médicas |  Deisy       |Se están creando los servicios correspondientes para la generación de notificaciones. Cuando el campo citRecordatorio (de tipo booleano) sea True, se generará la notificación asociada en BD |No   | Continuar con la implementación del backend para posteriormente configurar las notificaciones push en el frontend|
