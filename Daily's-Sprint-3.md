@@ -1,3 +1,16 @@
+##  Daily N°3 - Sprint 3
+
+###  Fecha: 01 / Noviembre / 2025 - Hora: 8:24pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU006](HU006) Recibir notificación de citas médicas |  Deisy       |Se están creando los servicios correspondientes para la generación de notificaciones. Cuando el campo citRecordatorio (de tipo booleano) sea True, se generará la notificación asociada en BD |No   | Continuar con la implementación del backend para posteriormente configurar las notificaciones push en el frontend|
+| [HU008](HU008) Recibir notificación de medicamentos |  Jennifer       |Se están desarrollando los servicios correspondientes para la generación de notificaciones. Cuando el campo medRecordatorio (de tipo booleano) sea True, se generarán las notificaciones asociadas según el valor del campo citDuracion en la base de datos, el cual determina la cantidad de notificaciones periódicas |No   | Continuar con la implementación del backend para posteriormente configurar las notificaciones push en el frontend|
+
 ##  Daily N°2 - Sprint 3
 
 ###  Fecha: 30 / Octubre / 2025 - Hora: 8:24pm
@@ -8,12 +21,12 @@
 
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU016](HU016) Visualizar citas pendientes|  Deisy       |Se creó la pantalla de Visualizar citas pendientes utilizando un Tab Bar para la navegación entre secciones y widgets tipo card para mostrar los atributos de cada cita de manera visual y ordenada |No   | Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
-| [HU017](HU017) Visualizar citas asistidas|  Deisy       |Se desarrolló la pantalla de Visualizar citas asistidas aplicando un Tab Bar para la navegación y widgets tipo card para la presentación de los detalles de cada cita |No   | Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
-| [HU018](HU018) Visualizar citas canceladas|  Deisy       |Se implementó la pantalla de Visualizar citas canceladas usando un Tab Bar para organizar la navegación entre categorías y widgets tipo card para mostrar la información de cada cita de forma clara y accesible |No   | Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
-| [HU019](HU019) Visualizar medicamentos programados|  Jennifer    |Se creó la pantalla de Visualizar medicamentos programados utilizando un Tab Bar para navegar entre categorías de medicamentos y widgets tipo card para presentar los atributos de cada medicamento de manera organizada|No|Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
-| [HU020](HU020) Visualizar medicamentos consumidos|  Jennifer    |Se desarrolló la pantalla de Visualizar medicamentos consumidos aplicando un Tab Bar para la navegación y widgets tipo card para mostrar los detalles de cada medicamento consumido de manera clara|No|Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
-| [HU021](HU021) Visualizar medicamentos omitidos|  Jennifer    |Se implementó la pantalla de Visualizar medicamentos omitidos usando un Tab Bar para organizar la navegación entre secciones y widgets tipo card para mostrar la información de los medicamentos omitidos de forma estructurada|No|Realizar la conexión entre el backend y el frontend para que las pantallas puedan cargar y mostrar los datos desde la base de datos de manera dinámica|
+| [HU016](HU016) Visualizar citas pendientes|  Deisy       |Se creó la pantalla de Visualizar citas pendientes utilizando un Tab Bar para la navegación entre secciones y widgets tipo card para mostrar los atributos de cada cita de manera visual y ordenada |No   | Continuar con deuda técnica|
+| [HU017](HU017) Visualizar citas asistidas|  Deisy       |Se desarrolló la pantalla de Visualizar citas asistidas aplicando un Tab Bar para la navegación y widgets tipo card para la presentación de los detalles de cada cita |No   | Continuar con deuda técnica|
+| [HU018](HU018) Visualizar citas canceladas|  Deisy       |Se implementó la pantalla de Visualizar citas canceladas usando un Tab Bar para organizar la navegación entre categorías y widgets tipo card para mostrar la información de cada cita de forma clara y accesible |No   | Continuar con deuda técnica|
+| [HU019](HU019) Visualizar medicamentos programados|  Jennifer    |Se creó la pantalla de Visualizar medicamentos programados utilizando un Tab Bar para navegar entre categorías de medicamentos y widgets tipo card para presentar los atributos de cada medicamento de manera organizada|No|Continuar con deuda técnica|
+| [HU020](HU020) Visualizar medicamentos consumidos|  Jennifer    |Se desarrolló la pantalla de Visualizar medicamentos consumidos aplicando un Tab Bar para la navegación y widgets tipo card para mostrar los detalles de cada medicamento consumido de manera clara|No|Continuar con deuda técnica|
+| [HU021](HU021) Visualizar medicamentos omitidos|  Jennifer    |Se implementó la pantalla de Visualizar medicamentos omitidos usando un Tab Bar para organizar la navegación entre secciones y widgets tipo card para mostrar la información de los medicamentos omitidos de forma estructurada|No|Continuar con deuda técnica|
 
 ### Deuda técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
