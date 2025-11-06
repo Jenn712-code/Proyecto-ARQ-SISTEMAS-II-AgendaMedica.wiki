@@ -1,3 +1,32 @@
+##  Daily N°5 - Sprint 3
+
+###  Fecha: 05 / Noviembre / 2025 - Hora: 10:51pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+### Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU006](HU006) Recibir notificación de citas médicas |  Deisy       |Se completó la verificación de configuración de recordatorios antes de guardar una cita. Si el usuario no tiene configurado el recordatorio, se muestra un popup de confirmación (DialogUtils.showDialogConfirm) que redirige automáticamente al perfil para configurar el recordatorio. También se actualizó la función de guardado de cita para validar sesión, token y estado de configuración; si en el popup de configurar recordatorio de cita el usuario confirma o cancela, igualmente se le redirige a la página de crear cita con los campos previamente llenados| No| Integrar la lógica de envío de notificación en el backend una vez se confirme el registro exitoso de la cita   |
+| [HU008](HU008) Recibir notificación de medicamentos |  Jennifer       |Se completó la verificación de configuración de recordatorios antes de guardar un medicamento. Si el usuario no tiene configurado el recordatorio, se muestra un popup de confirmación (DialogUtils.showDialogConfirm) que redirige automáticamente al perfil para configurar el recordatorio. También se actualizó la función de guardado de medicamento para validar sesión, token y estado de configuración; si en el popup de configurar recordatorio de medicamento el usuario confirma o cancela, igualmente se le redirige a la página de crear medicamento con los campos previamente llenados |No   | Integrar la lógica de envío de notificación en el backend una vez se confirme el registro exitoso del medicamento|
+
+##  Daily N°4 - Sprint 3
+
+###  Fecha: 03 / Noviembre / 2025 - Hora: 8:50pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+### Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU006](HU006) Recibir notificación de citas médicas |  Deisy       |Se logró finalizar la implementación y el flujo correcto del servicio de generación de citas, el cual se ejecuta al guardar una cita validando la cédula del paciente y el tipo de servicio correspondiente |Manejo de errores cuando el recordatorio no ha sido asignado después de guardar la cita y activar el recordatorio| Solucionar el bloqueante e implementar el flujo de guardado de cita en el frontend con configuración de recordatorio cuando esta no exista, además del almacenamiento de notificaciones en la base de datos|
+| [HU008](HU008) Recibir notificación de medicamentos |  Jennifer       |Se terminó de implementar en los servicios el cálculo del tiempo de anticipación de las notificaciones generadas a partir de la duración y la frecuencia del tratamiento. Adicionalmente, se limitaron dichos campos a una duración máxima de un mes y una frecuencia máxima de 24 horas |No   | Continuar con la implementación del flujo correspondiente en el frontend|
+
+
 ##  Daily N°3 - Sprint 3
 
 ###  Fecha: 01 / Noviembre / 2025 - Hora: 10:51pm
