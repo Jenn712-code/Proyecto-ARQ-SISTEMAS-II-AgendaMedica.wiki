@@ -1,3 +1,49 @@
+##  Daily N°8 - Sprint 3
+
+###  Fecha: 11 / Noviembre / 2025 - Hora: 04:20pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU012](HU012) Registrar archivo en historial médico|  Deisy|Se completó el diseño de la pantalla de Historial Médico, junto con la implementación del flujo de carga de archivos en el frontend. Actualmente, el usuario puede seleccionar y visualizar los archivos cargados en la interfaz |No   | Conectar el frontend con el backend para el guardado de archivos en formato PDF y habilitar la carga automática de estos una vez almacenados en el servidor |
+| [HU016](HU016) Visualizar citas pendientes|  Deisy       |Se implementó el envío de un JSON desde el backend con la categoría “citas pendientes”, permitiendo al frontend cargar dinámicamente las citas tanto desde la base de datos como desde las creadas recientemente. La vista correspondiente en el TabBar se actualiza en tiempo real |No   | HU TERMINADA|
+| [HU017](HU017) Visualizar citas asistidas|  Deisy       |Se implementó el envío de un JSON desde el backend con la categoría “citas asistidas”, permitiendo al frontend cargar dinámicamente las citas tanto desde la base de datos como desde las creadas recientemente. La vista correspondiente en el TabBar se actualiza en tiempo real |No   | HU TERMINADA|
+| [HU018](HU018) Visualizar citas canceladas|  Deisy       |Se implementó el envío de un JSON desde el backend con la categoría “citas no asistidas”, permitiendo al frontend cargar dinámicamente las citas tanto desde la base de datos como desde las creadas recientemente. La vista correspondiente en el TabBar se actualiza en tiempo real |No   | HU TERMINADA|
+| [HU019](HU019) Visualizar medicamentos programados|  Jennifer    |Se implementó el envío de un JSON desde el backend con la categoría “medicamentos programados”, permitiendo al frontend cargar dinámicamente los medicamentos tanto desde la base de datos como desde los creados recientemente. La vista correspondiente en el TabBar se actualiza en tiempo real|No|HU TERMINADA|
+| [HU020](HU020) Visualizar medicamentos consumidos|  Jennifer    |Se implementó el envío de un JSON desde el backend con la categoría “medicamentos consumidos”, permitiendo al frontend cargar dinámicamente los medicamentos tanto desde la base de datos como desde los creados recientemente. La vista correspondiente en el TabBar se actualiza en tiempo real|No|HU TERMINADA|
+| [HU021](HU021) Visualizar medicamentos omitidos|  Jennifer    |Se implementó el envío de un JSON desde el backend con la categoría “medicamentos no consumidos”, permitiendo al frontend cargar dinámicamente los medicamentos tanto desde la base de datos como desde los creados recientemente. La vista correspondiente en el TabBar se actualiza en tiempo real|No|HU TERMINADA|
+
+##  Daily N°7 - Sprint 3
+
+###  Fecha: 09 / Noviembre / 2025 - Hora: 10:51pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+### Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU006](HU006) Recibir notificación de citas médicas |  Deisy       || No| |
+| [HU008](HU008) Recibir notificación de medicamentos |  Jennifer       | |No   | |
+
+##  Daily N°6 - Sprint 3
+
+###  Fecha: 07 / Noviembre / 2025 - Hora: 10:51pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+### Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU006](HU006) Recibir notificación de citas médicas |  Deisy       || No| |
+| [HU008](HU008) Recibir notificación de medicamentos |  Jennifer       | |No   | |
+
 ##  Daily N°5 - Sprint 3
 
 ###  Fecha: 05 / Noviembre / 2025 - Hora: 10:51pm
