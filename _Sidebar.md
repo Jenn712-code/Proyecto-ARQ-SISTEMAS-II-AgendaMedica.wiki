@@ -16,6 +16,9 @@
 * [Sprint Backlog 2](Sprint-backlog-2)
 * [Sprint Backlog 3](Sprint-backlog-3)
 
+#### Diagramas UML
+* [Diagrama de despliegue](Diagrama-de-despliegue)
+
 ***
 #### Seguimiento
 * [Daily's Sprint 1](Daily's-Sprint-1)
