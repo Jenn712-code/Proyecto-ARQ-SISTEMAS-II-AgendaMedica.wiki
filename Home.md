@@ -9,3 +9,6 @@ Aquí encontrarás el proyecto Agenda Médica, una aplicación móvil pensada pa
 |Deisy Lorena Jiménez Martínez   |djumenezm@ucentral.edu.co|Desarrollador|
 |Jennifer López Vanegas          |jlopezv6@ucentral.edu.co |Desarrollador|
 |Giovanny Briceño                |gbricenor@ucentral.edu.co|Asesor       |
+
+### Video explicativo uso general de la App - MedPlanner
+* [MedPlanner](https://drive.google.com/file/d/11K5YAuXR9J52PNpYPfuHyVPGQH5iGzjd/view?usp=drive_link)
