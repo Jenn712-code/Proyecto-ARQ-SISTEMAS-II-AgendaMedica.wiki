@@ -1,3 +1,44 @@
+##  Daily N°11 - Sprint 3*4
+
+###  Fecha: 18 / Noviembre / 2025 - Hora: 10:00am
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+Se trabaja en algunas HU correspondientes al Sprint 4 para dar finalidad y cierre al proyecto
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU014](HU014) Registro de nuevo usuario                  | Jennifer     | Se crean los servicios, repositorio, dto y recursos para la creación y registro del paciente a la app, se conecta con el frontend, se hacen validaciones y el paciente se registra correctamente      | No| HU TERMINADA|
+
+##  Daily N°10 - Sprint 3
+
+###  Fecha: 15 / Noviembre / 2025 - Hora: 04:20pm
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU012](HU012) Registrar archivo en historial médico|  Deisy|No se lográ la conexión con el backend para la carga de archivos pdf |Si   | Tratar de solucionar el error |
+
+
+##  Daily N°9 - Sprint 3/4
+
+###  Fecha: 13 / Noviembre / 2025 - Hora: 09:15am
+***
+
+* Asistente: Product Owner / Desarrollador: Deisy Jiménez 
+* Asistente: Scrum Master / Desarrollador: Jennifer López
+
+### Deuda técnica
+| HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
+|-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
+| [HU006](HU006) Recibir notificación de citas médicas |  Deisy       |Se realizan pruebas de notificaciones push genéricas sin conexión al backend generadas a través de pulsar un botón para comprobar su funcionamiento y es satisfactorio| No| Intentar seguir la misma metodología con conexión a backend para probar su funcionamiento|
+| [HU008](HU008) Recibir notificación de medicamentos |  Jennifer       |Se realizan pruebas de notificaciones push genéricas sin conexión al backend generadas a través de pulsar un botón para comprobar su funcionamiento y es satisfactorio |No   |Intentar seguir la misma metodología con conexión a backend para probar su funcionamiento|
+
 ##  Daily N°8 - Sprint 3
 
 ###  Fecha: 11 / Noviembre / 2025 - Hora: 04:20pm
@@ -27,8 +68,8 @@
 ### Deuda técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
-| [HU006](HU006) Recibir notificación de citas médicas |  Deisy       |Se implementaron los plugins necesarios para la configuración de notificaciones locales en Android; sin embargo, al realizar las pruebas no se generaron correctamente las notificaciones push| No| Intentar solucionar el inconveniente con la generación de notificaciones push; en caso de no lograrlo, continuar con el desarrollo de las demás HUs asignadas|
-| [HU008](HU008) Recibir notificación de medicamentos |  Jennifer       |Se implementaron los plugins y los archivos.dart necesarios para la configuración de notificaciones locales en Android; sin embargo, al realizar las pruebas no se generaron correctamente las notificaciones push |No   |Intentar solucionar el inconveniente con la generación de notificaciones push; en caso de no lograrlo, continuar con el desarrollo de las demás HUs asignadas |
+| [HU006](HU006) Recibir notificación de citas médicas |  Deisy       |Se implementaron los plugins necesarios para la configuración de notificaciones locales en Android; sin embargo, al realizar las pruebas no se generaron correctamente las notificaciones push| Si| Intentar solucionar el inconveniente con la generación de notificaciones push; en caso de no lograrlo, continuar con el desarrollo de las demás HUs asignadas|
+| [HU008](HU008) Recibir notificación de medicamentos |  Jennifer       |Se implementaron los plugins y los archivos.dart necesarios para la configuración de notificaciones locales en Android; sin embargo, al realizar las pruebas no se generaron correctamente las notificaciones push |Si   |Intentar solucionar el inconveniente con la generación de notificaciones push; en caso de no lograrlo, continuar con el desarrollo de las demás HUs asignadas |
 
 ##  Daily N°6 - Sprint 3
 
