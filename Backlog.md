@@ -50,3 +50,12 @@
 | [HU019](HU019) | Visualizar medicamentos programados      | 3      | Jennifer    |
 | [HU020](HU020) | Visualizar medicamentos consumidos       | 3      | Jennifer    |
 | [HU021](HU021) | Visualizar medicamentos omitidos         | 3      | Jennifer    |
+
+## Sprint Backlog 4
+| Código         | HU                                       | PHU    | Responsable | 
+| [HU003](HU003) | Actualizar cita médica                   | 3      | Deisy       |
+| [HU004](HU004) | Eliminar cita médica                     | 3      | Deisy       |
+| [HU010](HU010) | Actualizar medicamento                   | 3      | Jennifer    |
+| [HU011](HU011) | Eliminar medicamento                     | 3      | Jennifer    |
+| [HU013](HU013) | Buscar historial médico                  | 5      | Deisy       |
+| [HU014](HU014) | Registro de nuevo usuario                | 5      | Jennifer    |
