@@ -1,4 +1,4 @@
-##  Daily N°11 - Sprint 3*4
+##  Daily N°11 - Sprint 3/4
 
 ###  Fecha: 18 / Noviembre / 2025 - Hora: 10:00am
 ***
@@ -12,7 +12,7 @@ Se trabaja en algunas HU correspondientes al Sprint 4 para dar finalidad y cierr
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
 | [HU014](HU014) Registro de nuevo usuario                  | Jennifer     | Se crean los servicios, repositorio, dto y recursos para la creación y registro del paciente a la app, se conecta con el frontend, se hacen validaciones y el paciente se registra correctamente      | No| HU TERMINADA|
 
-##  Daily N°10 - Sprint 3
+##  Daily N°10 - Sprint 3/4
 
 ###  Fecha: 15 / Noviembre / 2025 - Hora: 04:20pm
 ***
