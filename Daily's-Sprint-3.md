@@ -20,6 +20,7 @@ Se trabaja en algunas HU correspondientes al Sprint 4 para dar finalidad y cierr
 * Asistente: Product Owner / Desarrollador: Deisy Jiménez 
 * Asistente: Scrum Master / Desarrollador: Jennifer López
 
+### Deuda técnica
 | HU Asignadas                                              | Desarrollador| ¿Qué ha hecho?  | ¿Hay bloqueantes? | ¿Qué voy a hacer?            |
 |-----------------------------------------------------------|--------------|-----------------|-------------------|------------------------------|
 | [HU012](HU012) Registrar archivo en historial médico|  Deisy|No se lográ la conexión con el backend para la carga de archivos pdf |Si   | Tratar de solucionar el error |
