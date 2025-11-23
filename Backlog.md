@@ -52,7 +52,8 @@
 | [HU021](HU021) | Visualizar medicamentos omitidos         | 3      | Jennifer    |
 
 ## Sprint Backlog 4
-| Código         | HU                                       | PHU    | Responsable | 
+| Código         | HU                                       | PHU    | Responsable |
+|----------------|------------------------------------------|--------|-------------|
 | [HU003](HU003) | Actualizar cita médica                   | 3      | Deisy       |
 | [HU004](HU004) | Eliminar cita médica                     | 3      | Deisy       |
 | [HU010](HU010) | Actualizar medicamento                   | 3      | Jennifer    |
